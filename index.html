@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="theme-color" content="#111827">
+ <meta name="description" content="Mr Perez Tire Shop - New and used tires.">
+ <title>Mr Perez Tire Shop | Tires</title>
+ 
+ <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+ 
+ <header class="header">
+  <div class="container header-content">
+   <div class="logo">
+    <h1>MR. PEREZ</h1>
+    <span>TIRE SHOP</span>
+   </div>
+   
+   <a href="#contact" class="header-contact">
+    Contact Us
+   </a>
+  </div>
+ </header>
+ 
+ <main>
+<!--   <section class="hero">
+ <div class="container">
+  <p class="eyebrow">NEW & USED TIRES</p>
+  
+  <h2>Find the Right Tires<br>for Your Vehicle</h2>
+  
+  <p class="hero-description">
+   Quality tires at affordable prices.
+   Call us today!
+  </p>
+  
+  <a href="#inventory" class="main-button">
+   Browse Tires
+  </a>
+ </div>
+</section> -->
+  
+  <section class="inventory container" id="inventory">
+   <div class="section-heading">
+    <p class="eyebrow">NUESTRO  INVENTARIO</p>
+    <h2>Available Tires</h2>
+    <p>Find tires by size and condition.</p>
+   </div>
+   
+   <div class="filters">
+    <input type="search" id="searchTire" placeholder="Search tire size...">
+    
+    <select id="conditionFilter">
+     <option value="all">All Tires</option>
+     <option value="new">New Tires</option>
+     <option value="used">Used Tires</option>
+    </select>
+   </div>
+   
+   <div id="tireResults" class="tire-grid">
+    <p class="loading">Loading inventory...</p>
+   </div>
+  </section>
+  
+  <section class="contact" id="contact">
+   <div class="container">
+    <p class="eyebrow">MR. PEREZ TIRE SHOP</p>
+    <h2>Need Help Finding Tires?</h2>
+    <p>Contact us today for availability.</p>
+    
+    <div class="contact-buttons">
+     <a href="#" id="callButton">Call Us</a>
+     <a href="#" id="whatsappButton">WhatsApp</a>
+    </div>
+   </div>
+  </section>
+ </main>
+ 
+ <footer>
+  <p>© 2026 Mr Perez Tire Shop</p>
+  <p>New & Used Tires / Repair</p>
+ </footer>
+ 
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+ <script src="js/config.js"></script>
+ <script src="js/supabase.js"></script>
+ <script src="js/catalogo.js"></script>
+ 
+</body>
+
+</html>
