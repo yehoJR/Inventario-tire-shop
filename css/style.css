@@ -74,15 +74,7 @@ body {
  
 }
 
-/* HERO */
 
-.hero {
- background: linear-gradient(120deg, #111827, #374151);
- color: white;
- padding: 9px 0;
- /* border: solid 2px red; */
- 
-}
 
 .eyebrow {
  color: var(--accent);
@@ -94,19 +86,10 @@ body {
  
 }
 
-.hero h2 {
- font-size: clamp(35px, 6vw, 58px);
- line-height: 1.1;
- margin-bottom: 20px;
- 
-}
 
-.hero-description {
- color: #d1d5db;
- font-size: 17px;
- line-height: 1.6;
- margin-bottom: 30px;
-}
+
+
+
 
 .main-button {
  display: inline-block;
@@ -230,34 +213,6 @@ footer {
  line-height: 1.8;
 }
 
-/* MOBILE */
-
-@media (max-width: 700px) {
- .hero {
-  padding: 70px 0;
- }
- 
- .tire-grid {
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
- }
- 
- .filters {
-  flex-direction: column;
- }
- 
- .section-heading h2 {
-  font-size: 27px;
- }
-}
-
-@media (max-width: 380px) {
- .tire-grid {
-  grid-template-columns: 1fr;
- }
-}
-
-
 
 /* TIRE CARDS */
 
@@ -302,4 +257,50 @@ footer {
 .tire-stock {
  color: #15803d !important;
  font-weight: bold;
+}
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+ 
+ .tire-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+ }
+ 
+ .filters {
+  flex-direction: column;
+ }
+ 
+ .section-heading h2 {
+  font-size: 27px;
+ }
+}
+
+@media (max-width: 380px) {
+ .tire-grid {
+  grid-template-columns: 1fr;
+ }
+
+.header-contact1 {
+ text-decoration: none;
+ background: var(--accent);
+ color: var(--dark);
+ padding: 5px;
+ border-radius: 7px;
+ font-weight: bold;
+ width: 80px;
+ /* border: solid 2px red; */
+ 
+}
+
+.header-contact {
+ font-size: 15px;
+ padding: 5px;
+}
+
+.logo h1 {
+ font-size: 17px;
+}
+
 }
