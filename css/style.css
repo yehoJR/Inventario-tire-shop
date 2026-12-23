@@ -298,7 +298,7 @@ footer {
  }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 400px) {
  .tire-grid {
   grid-template-columns: 1fr;
  }
@@ -312,19 +312,20 @@ footer {
  text-decoration: none;
  background: var(--accent);
  color: var(--dark);
- padding: 5px;
+ padding: 8px 5px;
  border-radius: 7px;
  font-weight: bold;
  width: fit-content;
- font-size: 12px;
+ font-size: 14px;
+ text-align: center;
 
  /* border: solid 2px red; */
  
 }
 
 .header-contact {
- font-size: 12px;
- padding: 5px;
+ font-size: 14px;
+ padding: 8px 5px;
 }
 
 .logo h1 {
