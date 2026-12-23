@@ -63,6 +63,27 @@ body {
  font-weight: bold;
 }
 
+
+ .header-container {
+  display: flex;
+  gap: 5px;
+ }
+
+.header-contact1 {
+    display:flex;
+ text-decoration: none;
+ background: var(--accent);
+ color: var(--dark);
+ padding: 5px;
+ border-radius: 7px;
+ font-weight: bold;
+ width: fit-content;
+ font-size: 15px;
+ align-items: center;
+ /* border: solid 2px red; */
+ 
+}
+
 .header-contact {
  text-decoration: none;
  background: var(--accent);
@@ -282,6 +303,11 @@ footer {
   grid-template-columns: 1fr;
  }
 
+ .header-container {
+  display: flex;
+  gap: 5px;
+ }
+
 .header-contact1 {
  text-decoration: none;
  background: var(--accent);
@@ -289,13 +315,15 @@ footer {
  padding: 5px;
  border-radius: 7px;
  font-weight: bold;
- width: 80px;
+ width: fit-content;
+ font-size: 12px;
+
  /* border: solid 2px red; */
  
 }
 
 .header-contact {
- font-size: 15px;
+ font-size: 12px;
  padding: 5px;
 }
 
