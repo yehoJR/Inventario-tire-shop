@@ -70,7 +70,7 @@
 
       const stock = document.createElement("p");
       stock.className = "tire-stock";
-      stock.textContent = `Available: ${tire.stock}`;
+      stock.textContent = `Disponible: ${tire.stock}`;
 
       card.append(title, brand, conditionText, stock);
       results.appendChild(card);
