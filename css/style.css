@@ -464,4 +464,13 @@ footer {
   .contact h2 {
     font-size: 18px;
   }
+  .filters {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .filters  #conditionFilter{
+    flex-direction: column;
+    width: 100px;
+  }
 }
