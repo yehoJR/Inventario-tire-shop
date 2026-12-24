@@ -465,8 +465,12 @@ footer {
     font-size: 18px;
   }
   .filters {
-    flex-direction: column;
+    flex-direction: row;
     gap: 3px;
+  }
+  .filters #searchTire {
+    flex-direction: column;
+    width: 300px;
   }
 
   .filters  #conditionFilter{
