@@ -146,8 +146,8 @@ body {
 
 .filters {
  display: flex;
- gap: 12px;
- margin-bottom: 30px;
+ gap: 10px;
+ margin-bottom: 3px;
 }
 
 .filters input,
@@ -293,7 +293,8 @@ footer {
 
 @media (max-width: 390px) {
  .tire-grid {
-  grid-template-columns: 1fr;
+  grid-template-columns: 1fr 1fr;
+ 
  }
 
  .header-container {
