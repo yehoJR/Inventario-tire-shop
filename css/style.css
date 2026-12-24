@@ -6,6 +6,7 @@
   --text: #374151;
   --muted: #6b7280;
   --white: #ffffff;
+  --accent1: #2118c4;
 }
 
 * {
@@ -159,7 +160,7 @@ body {
 
 .filters input:focus,
 .filters select:focus {
-  border-color: var(--accent);
+  border-color: var(--accent1);
 }
 
 /* TIRES GRID */
