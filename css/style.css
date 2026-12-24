@@ -1,334 +1,320 @@
 :root {
- --bg: #f5f6f8;
- --dark: #111827;
- --dark-light: #1f2937;
- --accent: #f59e0b;
- --text: #374151;
- --muted: #6b7280;
- --white: #ffffff;
+  --bg: #f5f6f8;
+  --dark: #111827;
+  --dark-light: #1f2937;
+  --accent: #f59e0b;
+  --text: #374151;
+  --muted: #6b7280;
+  --white: #ffffff;
 }
 
 * {
- margin: 0;
- padding: 0;
- box-sizing: border-box;
- /* border:solid red 2px; */
- 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* border:solid red 2px; */
 }
 
 html {
- scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
- font-family: Arial, Helvetica, sans-serif;
- background: var(--bg);
- color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
 }
 
 .container {
- width: min(1120px, 92%);
- margin: auto;
+  width: min(1120px, 92%);
+  margin: auto;
 }
 
 /* HEADER */
 
 .header {
- background: var(--dark);
- color: var(--white);
- padding: 8px 0;
- /* position: sticky;
+  background: var(--dark);
+  color: var(--white);
+  padding: 8px 0;
+  /* position: sticky;
  top: 0;
  z-index: 1000; */
- /* border: solid 2px red; */
+  /* border: solid 2px red; */
 }
 
 .header-content {
- display: flex;
- justify-content: space-between;
- align-items: center;
- 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo h1 {
- font-size: 23px;
- font-weight: 900;
- letter-spacing: 1px;
- 
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 1px;
 }
 
 .logo span {
- color: var(--accent);
- font-size: 11px;
- letter-spacing: 4px;
- font-weight: bold;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: bold;
 }
 
- .header-container {
+.header-container {
   display: flex;
   gap: 5px;
- }
+}
 
 .header-contact1 {
-    display:flex;
- text-decoration: none;
- background: var(--accent);
- color: var(--dark);
- padding: 5px;
- border-radius: 7px;
- font-weight: bold;
- width: fit-content;
- font-size: 15px;
- align-items: center;
- /* border: solid 2px red; */
- 
+  display: flex;
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--dark);
+  padding: 5px;
+  border-radius: 7px;
+  font-weight: bold;
+  width: fit-content;
+  font-size: 15px;
+  align-items: center;
+  /* border: solid 2px red; */
 }
 
 .header-contact {
- text-decoration: none;
- background: var(--accent);
- color: var(--dark);
- padding: 11px 18px;
- border-radius: 7px;
- font-weight: bold;
- /* border: solid 2px red; */
- 
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--dark);
+  padding: 11px 18px;
+  border-radius: 7px;
+  font-weight: bold;
+  /* border: solid 2px red; */
 }
 
 .eyebrow {
- color: var(--accent);
- font-size: 24px;
- font-weight: bold;
- letter-spacing: 1px;
- margin-bottom: 8px;
- /* border: solid 2px red; */
- 
+  color: var(--accent);
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  /* border: solid 2px red; */
 }
 
 .main-button {
- display: inline-block;
- background: var(--accent);
- color: var(--dark);
- padding: 15px 25px;
- border-radius: 7px;
- text-decoration: none;
- font-weight: bold;
- 
+  display: inline-block;
+  background: var(--accent);
+  color: var(--dark);
+  padding: 15px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 /* INVENTORY */
 
 .inventory {
- padding-top: 3px;
- padding-bottom: 30px;
- /* border: solid 2px red; */
- 
+  padding-top: 3px;
+  padding-bottom: 30px;
+  /* border: solid 2px red; */
 }
 
 .section-heading {
- text-align: center;
- margin-bottom: 10px;
- /* border: solid 2px red; */
- 
+  text-align: center;
+  margin-bottom: 10px;
+  /* border: solid 2px red; */
 }
 
 .section-heading h2 {
- color: var(--dark);
- font-size: 32px;
- margin-bottom: 10px;
- /* border: solid 2px red; */
- 
+  color: var(--dark);
+  font-size: 32px;
+  margin-bottom: 10px;
+  /* border: solid 2px red; */
 }
 
 .section-heading p:last-child {
- color: var(--muted);
+  color: var(--muted);
 }
 
 .filters {
- display: flex;
- gap: 10px;
- margin-bottom: 3px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 3px;
 }
 
 .filters input,
 .filters select {
- width: 100%;
- min-width: 0;
- padding: 14px;
- border: 1px solid #d1d5db;
- border-radius: 8px;
- background: white;
- font-size: 15px;
- outline: none;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  font-size: 15px;
+  outline: none;
 }
 
 .filters input:focus,
 .filters select:focus {
- border-color: var(--accent);
+  border-color: var(--accent);
 }
 
 /* TIRES GRID */
 
 .tire-grid {
- display: grid;
- grid-template-columns: repeat(3, 1fr);
- gap: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
 }
 
 .loading {
- color: var(--muted);
- grid-column: 1 / -1;
- text-align: center;
- padding: 30px;
+  color: var(--muted);
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 30px;
 }
 
 /* CONTACT */
 
 .contact {
- background: var(--dark-light);
- color: white;
- text-align: center;
- padding: 65px 20px;
+  background: var(--dark-light);
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
 }
 
 .contact h2 {
- font-size: 30px;
- margin-bottom: 12px;
+  font-size: 30px;
+  margin-bottom: 12px;
 }
 
 .contact p:not(.eyebrow) {
- color: #d1d5db;
+  color: #d1d5db;
 }
 
 .contact-buttons {
- display: flex;
- justify-content: center;
- gap: 7px;
- margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 25px;
 }
 
 .contact-buttons a {
- text-decoration: none;
- background: var(--accent);
- color: var(--dark);
- padding: 10px 20px;
- border-radius: 7px;
- font-weight: bold;
+  text-decoration: none;
+  background: var(--accent);
+  color: var(--dark);
+  padding: 10px 20px;
+  border-radius: 7px;
+  font-weight: bold;
 }
 
 /* FOOTER */
 
 footer {
- background: #0b1120;
- color: #9ca3af;
- text-align: center;
- padding: 25px 15px;
- font-size: 13px;
- line-height: 1.8;
+  background: #0b1120;
+  color: #9ca3af;
+  text-align: center;
+  padding: 15px 15px;
+  font-size: 13px;
+  line-height: 1.8;
 }
-
 
 /* TIRE CARDS */
 
 .tire-card {
- background: #ffffff;
- border: 1px solid #e5e7eb;
- border-radius: 12px;
- padding: 20px;
- box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
- transition: transform 0.2s, box-shadow 0.2s;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
 }
 
 .tire-card:hover {
- transform: translateY(-4px);
- box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
 .tire-card h3 {
- color: #111827;
- font-size: 21px;
- margin-bottom: 10px;
+  color: #111827;
+  font-size: 21px;
+  margin-bottom: 5px;
 }
 
 .tire-card p {
- margin-bottom: 12px;
- font-size: 14px;
- color: #6b7280;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #6b7280;
 }
 
 .tire-condition {
- display: inline-block;
- background: #fef3c7;
- color: #92400e;
- padding: 6px 12px;
- border-radius: 20px;
- font-size: 11px;
- font-weight: bold;
- letter-spacing: 1px;
- margin-bottom: 12px;
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
 }
 
 .tire-stock {
- color: #15803d !important;
- font-weight: bold;
+  color: #15803d !important;
+  font-weight: bold;
 }
 
 /* MOBILE */
 
 @media (max-width: 500px) {
- 
- .tire-grid {
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
- }
- 
- .filters {
-  flex-direction: column;
- }
- 
- .section-heading h2 {
-  font-size: 27px;
- }
+  .tire-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
 }
 
+/* RESPONSIVE STYLES FOR SMALLER SCREENS */
 @media (max-width: 390px) {
- .tire-grid {
-  grid-template-columns: 1fr 1fr;
- 
- }
+  .tire-grid {
+    grid-template-columns: 1fr 1fr;
+  }
 
- .header-container {
-  display: flex;
-  gap: 5px;
- }
+  .header-container {
+    display: flex;
+    gap: 5px;
+  }
 
-.header-contact1 {
- text-decoration: none;
- background: var(--accent);
- color: var(--dark);
- padding: 8px 5px;
- border-radius: 7px;
- font-weight: bold;
- width: fit-content;
- font-size: 14px;
- text-align: center;
+  .header-contact1 {
+    text-decoration: none;
+    background: var(--accent);
+    color: var(--dark);
+    padding: 8px 5px;
+    border-radius: 7px;
+    font-weight: bold;
+    width: fit-content;
+    font-size: 14px;
+    text-align: center;
 
- /* border: solid 2px red; */
- 
+    /* border: solid 2px red; */
+  }
+
+  .header-contact {
+    font-size: 14px;
+    padding: 8px 5px;
+  }
+
+  .logo h1 {
+    font-size: 17px;
+  }
 }
-
-.header-contact {
- font-size: 14px;
- padding: 8px 5px;
-}
-
-.logo h1 {
- font-size: 17px;
-}
-
-}
-
-
 
 /* BOTON CALCULADORA */
 .calculator-open {
@@ -466,5 +452,11 @@ footer {
 
   .calculator-open {
     width: calc(100% - 40px);
+  }
+}
+/* RESPONSIVE STYLES FOR CONTACT SECTION */
+@media (max-width: 600px) {
+  .contact h2 {
+    font-size: 18px;
   }
 }
