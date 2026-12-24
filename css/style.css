@@ -320,7 +320,7 @@ footer {
 .calculator-open {
   display: block;
   width: fit-content;
-  margin: 5px auto;
+  margin: 10px auto;
   padding: 10px 24px;
   background: #2563eb;
   color: #fff;
