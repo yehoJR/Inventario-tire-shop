@@ -334,3 +334,144 @@ footer {
 }
 
 }
+
+
+
+/* BOTON CALCULADORA */
+.calculator-open {
+  display: block;
+  width: fit-content;
+  margin: 5px auto;
+  padding: 14px 24px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: solid 2px red;
+}
+
+/* FONDO DE LA VENTANA */
+.calculator-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.75);
+  padding: 20px;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator-modal.active {
+  display: flex;
+}
+
+/* VENTANA */
+.calculator-window {
+  position: relative;
+  background: #fff;
+  color: #111827;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 16px;
+  /* border: solid 2px red; */
+}
+
+/* BOTON CERRAR */
+.calculator-close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 30px;
+  cursor: pointer;
+  color: #374151;
+}
+
+/* TITULO */
+.calculator-window h2 {
+  margin: 0 35px 8px 0;
+  font-size: 24px;
+}
+
+.calculator-window > p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* CAMPOS */
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.calculator-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.calculator-input h3 {
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+.calculator-input input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* BOTON COMPARAR */
+#calculateTires {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* RESULTADOS */
+.calculator-results {
+  margin-top: 20px;
+  padding: 16px;
+  background: #f3f4f6;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+
+.calculator-results h3 {
+  margin-top: 0;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+  .calculator-window {
+    padding: 22px 16px;
+  }
+
+  .calculator-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-open {
+    width: calc(100% - 40px);
+  }
+}

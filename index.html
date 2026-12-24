@@ -1,87 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <meta
+      name="description"
+      content="Mr Perez Tire Shop - New and used tires."
+    />
+    <title>Mr Perez Tire Shop | Tires</title>
 
-<head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <meta name="theme-color" content="#111827">
- <meta name="description" content="Mr Perez Tire Shop - New and used tires.">
- <title>Mr Perez Tire Shop | Tires</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
- <link rel="stylesheet" href="css/style.css">
-</head>
+  <body>
+    <header class="header" id="inventory">
+      <div class="container header-content">
+        <div class="logo">
+          <h1>MR. PEREZ</h1>
+          <span>TIRE SHOP</span>
+        </div>
 
-<body>
- 
- <header class="header"  id="inventory">
-  <div class="container header-content">
-   <div class="logo">
-    <h1>MR. PEREZ</h1>
-    <span>TIRE SHOP</span>
-   </div>
-   
-   <div class="header-container">
-    <a href="https://tire-shop-iota.vercel.app/" class="header-contact1">
- 	Pagina Principal
-   </a>
-   <a href="#contact" class="header-contact">
-    Contactanos
-   </a>
-   </div>
+        <div class="header-container">
+          <a href="https://tire-shop-iota.vercel.app/" class="header-contact1">
+            Pagina Principal
+          </a>
+          <a href="#contact" class="header-contact"> Contactanos </a>
+        </div>
+      </div>
+    </header>
 
-  </div>
- </header>
- 
- <main>
+    <main>
+      <button type="button" id="openTireCalculator" class="calculator-open">
+        📏 Calculadora de Llantas
+      </button>
 
-  <section class="inventory container" >
-   <div class="section-heading">
-    <p class="eyebrow">NUESTRO  INVENTARIO</p>
-    <h2>Llantas Disponibles</h2>
-    <p>Buscar por tamaño y estado.</p>
-   </div>
-   
-   <div class="filters">
-    <input type="search" id="searchTire" placeholder="Buscar.E.j 245/45R17 ">
-    
-    <select id="conditionFilter">
-     <option value="all">Todos</option>
-     <option value="new">Nuevas</option>
-     <option value="used">Usadas</option>
-    </select>
-   </div>
-   
-   <div id="tireResults" class="tire-grid">
-    <p class="loading">Loading inventory...</p>
-   </div>
-  </section>
-  
-  <section class="contact" id="contact">
-   <div class="container">
-    <p class="eyebrow">MR. PEREZ TIRE SHOP</p>
-    <h2>Need Help Finding Tires?</h2>
-    <p>Contact us today for availability.</p>
-    
-    <div class="contact-buttons">
-    	<a href="#inventory">Inicio</a>
-    	
-     <a href="#" id="callButton">Call Us</a>
-     <a href="#" id="whatsappButton">WhatsApp</a>
-    </div>
-   </div>
-  </section>
- </main>
- 
- <footer>
-  <p>© 2026 Mr Perez Tire Shop</p>
-  <p>New & Used Tires / Repair</p>
- </footer>
- 
- <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
- <script src="js/config.js"></script>
- <script src="js/supabase.js"></script>
- <script src="js/catalogo.js"></script>
- 
-</body>
+      <div class="calculator-modal" id="tireCalculatorModal">
+        <div class="calculator-window">
+          <button
+            type="button"
+            id="closeTireCalculator"
+            class="calculator-close"
+          >
+            &times;
+          </button>
 
+          <h2>Calculadora de Llantas</h2>
+          <p>Compara dos medidas de llantas.</p>
+
+          <div class="calculator-grid">
+            <div class="calculator-input">
+              <h3>Medida Original</h3>
+              <input
+                type="number"
+                id="width1"
+                placeholder="Ancho"
+                value="235"
+              />
+              <input
+                type="number"
+                id="profile1"
+                placeholder="Perfil"
+                value="55"
+              />
+              <input type="number" id="rim1" placeholder="Rin" value="17" />
+            </div>
+
+            <div class="calculator-input">
+              <h3>Medida Nueva</h3>
+              <input
+                type="number"
+                id="width2"
+                placeholder="Ancho"
+                value="245"
+              />
+              <input
+                type="number"
+                id="profile2"
+                placeholder="Perfil"
+                value="55"
+              />
+              <input type="number" id="rim2" placeholder="Rin" value="17" />
+            </div>
+          </div>
+
+          <button type="button" id="calculateTires">Comparar Llantas</button>
+
+          <div id="calculatorResults" class="calculator-results">
+            <p>Ingresa las medidas para comparar.</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="inventory container">
+        <div class="section-heading">
+          <p class="eyebrow">NUESTRO INVENTARIO</p>
+          <h2>Llantas Disponibles</h2>
+          <p>Buscar por tamaño y estado.</p>
+        </div>
+
+        <div class="filters">
+          <input
+            type="search"
+            id="searchTire"
+            placeholder="Buscar.E.j 245/45R17 "
+          />
+
+          <select id="conditionFilter">
+            <option value="all">Todos</option>
+            <option value="new">Nuevas</option>
+            <option value="used">Usadas</option>
+          </select>
+        </div>
+
+        <div id="tireResults" class="tire-grid">
+          <p class="loading">Loading inventory...</p>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container">
+          <p class="eyebrow">MR. PEREZ TIRE SHOP</p>
+          <h2>Need Help Finding Tires?</h2>
+          <p>Contact us today for availability.</p>
+
+          <div class="contact-buttons">
+            <a href="#inventory">Inicio</a>
+
+            <a href="#" id="callButton">Call Us</a>
+            <a href="#" id="whatsappButton">WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Mr Perez Tire Shop</p>
+      <p>New & Used Tires / Repair</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/config.js"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/catalogo.js"></script>
+  </body>
 </html>
